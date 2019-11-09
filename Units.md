@@ -1,3 +1,4 @@
+(For newly added unit factories, see [Factories](https://github.com/ThatOneBepis/Infinitodustry/wiki/Factories))
 Units what have been added, but are not that complex in nature:
 * Panzer IV H
 * Black widow (sort of)
