@@ -3,6 +3,7 @@ Block sub-categories of new blocks
 * [Distribution](https://github.com/ThatOneBepis/Infinitodustry/wiki/Distribution-blocks)
 * [Crafters](https://github.com/ThatOneBepis/Infinitodustry/wiki/Crafting)
 * [Liquid blocks](https://github.com/ThatOneBepis/Infinitodustry/wiki/Liquid-blocks)
+[Power](https://github.com/ThatOneBepis/Infinitodustry/wiki/Power-blocks)
 * [Unit factories](https://github.com/ThatOneBepis/Infinitodustry/wiki/Unit-pads)
 * [Effect](https://github.com/ThatOneBepis/Infinitodustry/wiki/Effect-buildings)
 * [Walls](https://github.com/ThatOneBepis/Infinitodustry/wiki/Walls)
