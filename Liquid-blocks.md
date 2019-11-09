@@ -6,6 +6,8 @@ There are some liquid-related blocks, this sub-category contains 2 types of liqu
 * Multidimensional portal
 * Snowball machine
 * Snowball freezer
+* Well
+
 2. Distribution
 * Silicatic conduit
 * Liquid distributor
