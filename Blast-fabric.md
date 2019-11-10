@@ -1,1 +1,1 @@
-![Blast fabric](file:///D:/Deving/Programs/Infinitodustry-dev/sprites/items/blast-fabric.png)
+![Blast fabric](https://github.com/ThatOneBepis/Infinitodustry/blob/master/sprites/items/blast-fabric.png)
