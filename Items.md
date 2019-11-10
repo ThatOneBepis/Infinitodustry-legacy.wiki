@@ -10,7 +10,7 @@ Other materials
 * Visionary glass, glass containing copper for magnifying purposes
 * Tau brick
 * Toughitinum, mostly used for units
-* Blast fabric
+* [Blast fabric](https://github.com/ThatOneBepis/Infinitodustry/wiki/Blast-fabric)
 * Stone
 
 Resources
