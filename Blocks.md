@@ -7,6 +7,7 @@ Block sub-categories of new blocks
 * [Power](https://github.com/ThatOneBepis/Infinitodustry/wiki/Power-blocks)
 * [Unit factories](https://github.com/ThatOneBepis/Infinitodustry/wiki/Unit-pads)
 * [Effect](https://github.com/ThatOneBepis/Infinitodustry/wiki/Effect-buildings)
+* [Environment](https://github.com/ThatOneBepis/Infinitodustry/wiki/Environment-blocks)
 * [Walls](https://github.com/ThatOneBepis/Infinitodustry/wiki/Walls)
 
 Blocks what have been edited in a way it would fit the mod
