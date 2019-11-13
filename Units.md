@@ -5,6 +5,7 @@ Units what have been added, but are not that complex in nature:
 
 Units what have been added, but are source-exclusive considering their mechanics:
 * Patrol drones (broken because their current AI, planned to be changed)
+* Metaphor (let it grow steadily)
 
 Mechs added (without hard-coded abilities)
 
