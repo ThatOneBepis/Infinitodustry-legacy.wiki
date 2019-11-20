@@ -4,7 +4,7 @@ Ores
 3. Matrix, with hardness of 6
 4. Tensor, with hardness of 8
 5. Infiar, with hardness of 10
-6. Ohnonium, with hardness of 15, appears to be unmineable by even the best drills
+6. Ohnonium, with hardness of 15
 
 Other materials
 * Visionary glass, glass containing copper for magnifying purposes
