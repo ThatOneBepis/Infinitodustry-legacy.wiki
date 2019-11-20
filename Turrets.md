@@ -4,6 +4,9 @@ Turrets usable in normal play
 * Blast
 * Grenadier
 
+Yeeters
+* Snowball yeeter
+
 Sandbox-only turrets
 * Sky cleaner
 * Eradication cannon
