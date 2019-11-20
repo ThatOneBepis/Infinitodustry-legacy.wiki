@@ -2,10 +2,18 @@
 Units what have been added, but are not that complex in nature:
 * Panzer IV H
 * Black widow (sort of)
+* An AA tank
+* Critter
+* Annihilator
 
 Units what have been added, but are source-exclusive considering their mechanics:
 * Patrol drones (broken because their current AI, planned to be changed)
 * Metaphor (let it grow steadily)
+* Experimental spider
+
+Gods
+* Omegaradicator
+* Dagger god
 
 Mechs added (without hard-coded abilities)
 
