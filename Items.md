@@ -16,7 +16,7 @@ Other materials
 Resources
 * Snowball
 * Snowball 2.0
-* Critter box (unimplemented)
+* Critter box 
 
 Liquids
 * Ionising fluid
