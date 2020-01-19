@@ -4,6 +4,11 @@ Turrets usable in normal play
 * Blast
 * Grenadier
 
+Expansion turrets
+* Railgun turret
+* Flak turret
+* Plasma turret
+
 Yeeters
 * Snowball yeeter
 
