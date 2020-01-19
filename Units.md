@@ -2,18 +2,26 @@
 Units what have been added, but are not that complex in nature:
 * Panzer IV H
 * Black widow (sort of)
-* An AA tank
+* An AA tank (not firing properly)
 * Critter
 * Annihilator
 
-Units what have been added, but are source-exclusive considering their mechanics:
+Deployable turrets:
+
+* Sniper
+
+Units what have been added, but require scripting considering their mechanics:
 * Patrol drones (broken because their current AI, planned to be changed)
 * Metaphor (let it grow steadily)
 * Experimental spider
+* Terran command tank
+* Corsair fighter
+* Literally every drone i want to add ever
 
 Gods
 * Omegaradicator
 * Dagger god
+* Supreme lich
 
 Mechs added (without hard-coded abilities)
 
