@@ -2,3 +2,4 @@
 * [Items](https://github.com/ThatOneBepis/Infinitodustry/wiki/Items)
 * [Units](https://github.com/ThatOneBepis/Infinitodustry/wiki/Units)
 * [Zones](https://github.com/ThatOneBepis/Infinitodustry/wiki/Zones)
+* [Expansions](https://github.com/ThatOneBepis/Infinitodustry/wiki/Expansions)
