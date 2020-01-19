@@ -1,16 +1,16 @@
-Unit pads for new units
+Unit factories for new units
 * Panzer IV H factory
 * Metaphorical lair
 * Critter box opener
 * Annihilator mech factory
 
-Unit pads for deployable turrets
+Unit factories for deployable turrets
 * Sniper factory
 
-Unit pads for drones
+Unit factories for drones
 * Patrol drone factories
 
-Unit pads for pre-existing units
+Unit factories for pre-existing units
 * Reaper capital ship factory
 * Lich battleship factory
 * Chaos array mech factory
