@@ -2,6 +2,7 @@ Floor
 * Tau floor plating
 * Light tau floor plating
 * Dark tau floor plating
+* Plastanic floor
 
 Liquid floor
 * Cryo-flowing floor
